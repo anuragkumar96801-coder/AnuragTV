@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anurag TV</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="play">▶</span><b>Anurag TV</b></div>
+  <div class="search"><input id="search" placeholder="Search videos"><button id="searchBtn">⌕</button></div>
+  <button class="avatar" title="Profile">A</button>
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <button class="nav active" data-view="Home">⌂ <span>Home</span></button>
+  <button class="nav" data-view="Shorts">▣ <span>Shorts</span></button>
+  <button class="nav" data-view="Subscriptions">▤ <span>Subscriptions</span></button>
+  <hr><button class="nav" data-view="You">◉ <span>You</span></button>
+  <p class="side-note">Anurag TV • Your video world</p>
+</aside>
+<main>
+  <div class="chips" id="chips">
+    <button class="chip selected">All</button><button class="chip">Music</button>
+    <button class="chip">Education</button><button class="chip">Gaming</button>
+    <button class="chip">News</button><button class="chip">Entertainment</button>
+  </div>
+  <section id="homeView">
+    <div class="section-head"><h1 id="heading">Recommended videos</h1><button class="upload" id="uploadBtn">＋ Upload</button></div>
+    <div class="grid" id="videoGrid"></div>
+  </section>
+  <section id="shortsView" class="hidden">
+    <h1>Shorts</h1><div class="shorts-grid" id="shortsGrid"></div>
+  </section>
+  <section id="youView" class="hidden">
+    <h1>Your account</h1><div class="account"><div class="big-avatar">A</div><h2>Welcome to Anurag TV</h2><p>Your profile, history and channel tools will appear here after account services are connected.</p><button class="upload" id="profileUpload">Upload a video</button></div>
+  </section>
+  <input id="fileInput" type="file" accept="video/*" hidden>
+  <div id="toast" class="toast"></div>
+</main>
+</div>
+<nav class="mobile-nav">
+<button data-view="Home">⌂<small>Home</small></button><button data-view="Shorts">▣<small>Shorts</small></button>
+<button id="mobileUpload" class="plus">＋</button><button data-view="Subscriptions">▤<small>Subs</small></button><button data-view="You">◉<small>You</small></button>
+</nav>
+<script src="/app.js"></script>
+</body></html>
